@@ -1,0 +1,81 @@
+# Theme: horizon
+# Dark cockpit philosophy
+
+# Main bg
+theme[main_bg]="#0c0e14"
+
+# Main text color
+theme[main_fg]="#7a8194"
+
+# Title color for boxes
+theme[title]="#8a90a0"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#6a9ad0"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#2a3548"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#c4c8d4"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#2a3040"
+
+# Misc colors for processes box including mini cpu graphs, details memory graph and details status text
+theme[proc_misc]="#5b7ea8"
+
+# Cpu box outline color
+theme[cpu_box]="#1a1e2a"
+
+# Memory/disks box outline color
+theme[mem_box]="#1a1e2a"
+
+# Net up/down box outline color
+theme[net_box]="#1a1e2a"
+
+# Processes box outline color
+theme[proc_box]="#1a1e2a"
+
+# Box divider line and small boxes line color
+theme[div_line]="#1a1e2a"
+
+# Temperature graph colors
+theme[temp_start]="#5a7a5a"
+theme[temp_mid]="#c9a04a"
+theme[temp_end]="#e05a5a"
+
+# CPU graph colors
+theme[cpu_start]="#5a7a5a"
+theme[cpu_mid]="#c9a04a"
+theme[cpu_end]="#e05a5a"
+
+# Mem/Disk free meter
+theme[free_start]="#5a7a5a"
+theme[free_mid]="#c9a04a"
+theme[free_end]="#e05a5a"
+
+# Mem/Disk cached meter
+theme[cached_start]="#5b7ea8"
+theme[cached_mid]="#7a6a8a"
+theme[cached_end]="#9a8aaa"
+
+# Mem/Disk available meter
+theme[available_start]="#5a7a5a"
+theme[available_mid]="#c9a04a"
+theme[available_end]="#e05a5a"
+
+# Mem/Disk used meter
+theme[used_start]="#5a7a5a"
+theme[used_mid]="#c9a04a"
+theme[used_end]="#e05a5a"
+
+# Download graph colors
+theme[download_start]="#4a7a7a"
+theme[download_mid]="#5b7ea8"
+theme[download_end]="#6a9ad0"
+
+# Upload graph colors
+theme[upload_start]="#7a6a8a"
+theme[upload_mid]="#9a8aaa"
+theme[upload_end]="#c9a04a"
